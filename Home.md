@@ -26,4 +26,4 @@ DRAGON.EXE contains the main game executable compressed with LZEXE. This executa
 
 The game data is stored in the VOLUME.* files with some game text strings being embedded in the DRAGON.EXE.
 
-VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Files inside the archives can be uncompressed, RLE compressed, or LZ compressed. If you place a file inside the game root dir, it will be loaded before the files in the archives.
+VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Files inside the archives can be either uncompressed, RLE compressed, or LZ compressed. If you place a file inside the game root dir, it will be loaded before the files in the archives.
