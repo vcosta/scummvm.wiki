@@ -18,8 +18,12 @@ I am mainly interested in "Rise of the Dragon" and "Heart of China". Rise of the
    7823 VOLUME.VGA
 ```
 
-DRAGON.EXE contains the main game executable compressed with LZEXE. The executable can be uncompressed either with [UNLZEXE](https://sourceforge.net/projects/clonekeenplus/files/Tools/unlzexe/) or with [UNP](http://unp.bencastricum.nl/). Once uncompressed it becomes around twice as large:
+DRAGON.EXE contains the main game executable compressed with LZEXE. This executable can be uncompressed either with [UNLZEXE](https://sourceforge.net/projects/clonekeenplus/files/Tools/unlzexe/) or with [UNP](http://unp.bencastricum.nl/). Once uncompressed it becomes around twice as large:
 
 ```
  204128 DRAGON.EXE
 ```
+
+The game data is stored in the VOLUME.* files with some game text strings being embedded in the DRAGON.EXE.
+
+VOLUME.VGA contains an index of the files contained in the VOLUME.00* files.
