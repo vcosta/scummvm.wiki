@@ -44,3 +44,5 @@ The archives for Rise of the Dragon contain files with these extensions:
 .GDS
 .ADS
 ```
+
+The files are made up of chunks with a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
