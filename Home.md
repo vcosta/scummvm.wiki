@@ -1,7 +1,7 @@
 This fork was done as a sandbox to experiment with a DGDS (Dynamix) SCUMMVM engine.
 Games which used DGDS include: Quarky & Quaysoo's Turbo Science, Heart of China, The Adventures of Willy Beamish, Rise of the Dragon.
 
-The format seems to have been used in several Dynamix games in several versions from the early titles to the later titles. So some parts of the file formats are also common with much later games like the RPG game: Betrayal at Krodor.
+The format seems to have been used in several Dynamix games, in several versions, from the early titles to the later titles. So some parts of the file formats are also common with much later games like the RPG game: Betrayal at Krodor.
 
 I am mainly interested in "Rise of the Dragon" and "Heart of China". Rise of the Dragon (PC version) contains these files:
 ```
