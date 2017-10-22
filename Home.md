@@ -35,9 +35,9 @@ The archives for Rise of the Dragon contain files with these extensions:
 .BMP - Image files.
 .FNT - Font files.
 .PAL - Palette files.
+.REQ
 .SDS
 .TTM - Dialog files.
-.REQ
 .SNG
 .OVL
 .RST
