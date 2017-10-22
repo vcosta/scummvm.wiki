@@ -3,7 +3,8 @@ Games which used DGDS include: Quarky & Quaysoo's Turbo Science, Heart of China,
 
 I am mainly interested in "Rise of the Dragon" and "Heart of China". Things I figured out so far about "Rise of the Dragon":
 Rise of the Dragon (PC version) contains these files:
-``` 102094 DRAGON.EXE
+```
+ 102094 DRAGON.EXE
   21152 INSTALL.COM
       2 RESOURCE.CFG
  769811 VOLUME.001
@@ -13,6 +14,9 @@ Rise of the Dragon (PC version) contains these files:
  197121 VOLUME.005
 1146429 VOLUME.006
  920644 VOLUME.007
-   7823 VOLUME.VGA```
+   7823 VOLUME.VGA
+```
 
-` 204128 DRAGON.EXE`
+```
+ 204128 DRAGON.EXE
+```
