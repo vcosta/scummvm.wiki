@@ -37,10 +37,10 @@ The archives for Rise of the Dragon contain files with these extensions:
 .PAL - Palette files.
 .SDS
 .TTM - Dialog files.
+.SNG
 .OVL
 .RST
 .GDS
-.SNG
 .REQ
 .ADS
 ```
