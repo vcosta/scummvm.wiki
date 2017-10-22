@@ -31,15 +31,15 @@ VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Fil
 The archives for Rise of the Dragon contain files with these extensions:
 
 ```
-*.RST
-*.OVL
-*.GDS
-*.SNG
-*.BMP
-*.REQ
-*.FNT
-*.SDS
-*.ADS
-*.TTM
-*.PAL
+.OVL
+.BMP - Image files.
+.RST
+.GDS
+.SNG
+.REQ
+.FNT
+.ADS
+.PAL - Palette files.
+.SDS
+.TTM - Dialog files.
 ```
