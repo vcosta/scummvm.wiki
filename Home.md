@@ -33,8 +33,8 @@ VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Fil
 The archives for Rise of the Dragon contain files with these extensions:
 
 ```
-.SCR
-.BMP - Image files.
+.SCR - Background screen.
+.BMP - Foreground brush.
 .FNT - EGA Font files.
 .PAL - Palette files.
 .REQ
