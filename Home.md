@@ -34,7 +34,7 @@ The archives for Rise of the Dragon contain files with these extensions:
 
 ```
 .SCR - Background screen.
-.BMP - Foreground brush.
+.BMP - Foreground sprite.
 .FNT - EGA Font files.
 .PAL - Palette files.
 .REQ
