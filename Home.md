@@ -55,3 +55,4 @@ The files contain a named header (like, "SCR") followed by a colon (':') and the
 
 ### Links to DGDS resources
 * http://www.shikadi.net/moddingwiki/RES_Format_(Stellar_7)
+* http://www.shikadi.net/moddingwiki/TIM_Resource_Format
