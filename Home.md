@@ -52,3 +52,6 @@ The files contain a named header (like, "SCR") followed by a colon (':') and the
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
 * https://github.com/alexbevi/scummvm/tree/dgds
+
+### Links to DGDS resources
+* http://www.shikadi.net/moddingwiki/RES_Format_(Stellar_7)
