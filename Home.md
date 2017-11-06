@@ -33,18 +33,18 @@ VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Fil
 The archives for Rise of the Dragon contain files with these extensions:
 
 ```
-.SCR - Background screen.
+.ADS
 .BMP - Foreground sprite.
 .FNT - EGA Font files.
+.GDS
+.OVL
 .PAL - Palette files.
 .REQ
-.SDS
-.TTM - Dialog files?
-.SNG - Song files?
-.OVL
 .RST
-.GDS
-.ADS
+.SCR - Background screen.
+.SDS
+.SNG - Song files?
+.TTM - Action Script files.
 ```
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
