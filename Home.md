@@ -44,7 +44,7 @@ The archives for Rise of the Dragon contain files with these extensions:
 .SCR - Background screen.
 .SDS
 .SNG - Song files?
-.TTM - Action Script files.
+.TTM - Action script files.
 ```
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
