@@ -67,6 +67,13 @@ Amiga version:
 ```
 .INS sound samples are in [IFF-8SVX](http://wiki.amigaos.net/wiki/8SVX_IFF_8-Bit_Sampled_Voice) format. These can be played with libavcodec i.e. `ffplay`. The files still have this comment: "Created Or Edited With Synthia Professional.". Synthia is a music composer suite, which comes with the SMUS Player software, that reads [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format music. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), another Dynamix game also based on the DGDS, also has music in this format. [UADE](http://zakalwe.fi/uade/) can play IFF-SMUS music.
 
+Mac version:
+```
+.SX - Sound (snd?)
+```
+MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format.
+http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7
+
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
 ### Links to previous DGDS engine attempts
