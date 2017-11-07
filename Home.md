@@ -33,6 +33,8 @@ The information which follows is second hand knowledge.
 
 VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Files inside the archives can be either uncompressed, RLE compressed, or LZW compressed. If you place a file inside the game root dir, it will be loaded before the files in the archives.
 
+The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
+
 The archives for Rise of the Dragon (PC) contain files with these extensions:
 
 ```
@@ -94,8 +96,6 @@ All the .BMP and .SCR images are in BIN|VGA format. Not compressed like the PC i
 The sound may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
 * http://systemsoundext.sourceforge.net/
 * https://github.com/Aleph-One-Marathon/alephone/blob/master/Source_Files/Sound/SoundFile.cpp
-
-The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
