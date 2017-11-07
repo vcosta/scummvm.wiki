@@ -56,7 +56,7 @@ Amiga version:
 .CRS
 .FNT
 .GDS
-.INS - Instrument (IFF 8SVX audio).
+.INS - Instrument ([IFF 8SVX](https://en.wikipedia.org/wiki/8SVX) audio).
 .PAL
 .REQ
 .RST
