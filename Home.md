@@ -90,7 +90,8 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 All the .BMP and .SCR pictures are uncompressed in BIN|VGA format.
 
 The sound may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. Also see:
-http://systemsoundext.sourceforge.net/
+* http://systemsoundext.sourceforge.net/
+* https://github.com/Aleph-One-Marathon/alephone/blob/master/Source_Files/Sound/SoundFile.cpp
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
