@@ -91,7 +91,7 @@ I have had less luck with the Amiga images. I hoped it was using the IFF-ILBM im
 .TTM
 .VIN
 ```
-All the .BMP and .SCR images are in BIN|VGA format. Not compressed like the PC images.
+All the .BMP and .SCR images are in BIN|VGA format. There are not compressed at all.
 
 The sound may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
 * http://systemsoundext.sourceforge.net/
