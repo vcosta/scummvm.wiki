@@ -56,7 +56,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .ADS
 .AMG
 .BMP
-.CRS
+.CRS - Cursor?
 .FNT
 .GDS
 .INS - Instrument (IFF-8SVX).
