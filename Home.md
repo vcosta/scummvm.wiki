@@ -65,7 +65,7 @@ Amiga version:
 .SNG
 .TTM
 ```
-The .INS instrument sound samples are in [IFF 8SVX](https://en.wikipedia.org/wiki/8SVX) format. These can be played with libavcodec i.e. `ffplay`. The files have this comment: "Created Or Edited With Synthia Professional.". This Synthia is a music composer software, which comes with a SMUS Player software, that seems to use the [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7, which is another Dynamix game that also uses DGDS, also has music in this format.
+The .INS instrument sound samples are in [IFF 8SVX](https://en.wikipedia.org/wiki/8SVX) format. These can be played with libavcodec i.e. `ffplay`. The files have this comment: "Created Or Edited With Synthia Professional.". This Synthia is a music composer software, which comes with a SMUS Player software, that seems to use the [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), which is another Dynamix game that also uses DGDS, also has music in this format.
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
