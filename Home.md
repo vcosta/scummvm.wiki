@@ -69,7 +69,7 @@ Amiga version:
 
 Mac version:
 ```
-.SCR - BIN|VGA format only.
+.SCR - Background screen (BIN|VGA).
 .SX - Sound (snd?).
 ```
 MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. Also see:
