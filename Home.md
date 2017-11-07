@@ -87,7 +87,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .TTM
 .VIN
 ```
-All the .BMP and .SCR pictures are uncompressed in the BIN|VGA format.
+All the .BMP and .SCR pictures are uncompressed in BIN|VGA format.
 
 The sound may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. Also see:
 http://systemsoundext.sourceforge.net/
