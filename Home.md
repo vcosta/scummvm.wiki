@@ -65,7 +65,7 @@ Amiga version:
 .SNG
 .TTM
 ```
-[IFF 8SVX](https://en.wikipedia.org/wiki/8SVX)
+The instrument sound samples are in [IFF 8SVX](https://en.wikipedia.org/wiki/8SVX) format which can be played with libavcodec (like with `ffplay`). The sound samples have this comment: > Created Or Edited With Synthia Professional.. Also [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7, another Dynamix game which also uses DGDS, 
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
