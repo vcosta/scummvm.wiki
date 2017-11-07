@@ -69,10 +69,9 @@ Amiga version:
 
 Mac version:
 ```
-.SX - Sound (snd?)
+.SX - Sound (snd?).
 ```
 MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format.
-http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
