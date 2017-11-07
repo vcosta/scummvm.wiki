@@ -56,7 +56,7 @@ Amiga version:
 .CRS
 .FNT
 .GDS
-.INS - Instrument ([IFF 8SVX](https://en.wikipedia.org/wiki/8SVX) audio).
+.INS - Instrument (IFF 8SVX).
 .PAL
 .REQ
 .RST
@@ -64,7 +64,8 @@ Amiga version:
 .SDS
 .SNG
 .TTM
-```
+
+[IFF 8SVX](https://en.wikipedia.org/wiki/8SVX)```
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
