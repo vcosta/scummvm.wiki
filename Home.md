@@ -72,7 +72,9 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 ```
 .INS sound samples are in [IFF-8SVX](http://wiki.amigaos.net/wiki/8SVX_IFF_8-Bit_Sampled_Voice) format. These can be played with libavcodec i.e. `ffplay`. The files still have this comment: "Created Or Edited With Synthia Professional.". Synthia is a music composer suite, which comes with the SMUS Player software, that reads [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format music. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), another Dynamix game also based on the DGDS, also has music in this format. [UADE](http://zakalwe.fi/uade/) can play IFF-SMUS music.
 
-I have had less luck with the Amiga images. I hoped it was using the IFF-ILBM image format. But it seems likely that the image data is compressed. The data chunks have this string inside: "LZNS05031990". Perhaps they are Lempel-Ziv encoded? The numbers in the string look like a date: 05-01-1990.
+I have had less luck with the Amiga images. I hoped it was using the IFF-ILBM image format. But it seems likely that the image data is compressed. The data chunks have this string inside:
+> LZNS05031990
+Perhaps they are Lempel-Ziv encoded? The numbers in the string look like a date: 05-01-1990.
 
 Quoting [this page](http://unusedino.de/ec64/technical/formats/lha.html):
 > The letters typically used in the compression string come from a combination of the creators initials of the LZ algorithm, Lempel/Ziv, and  the  author of the LHA program, Haruyasu Yoshizaki.
