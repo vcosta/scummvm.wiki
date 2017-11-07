@@ -30,7 +30,7 @@ The information which follows is second hand knowledge.
 
 VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Files inside the archives can be either uncompressed, RLE compressed, or LZW compressed. If you place a file inside the game root dir, it will be loaded before the files in the archives.
 
-The archives for Rise of the Dragon contain files with these extensions:
+The archives for Rise of the Dragon (PC) contain files with these extensions:
 
 ```
 .ADS
@@ -45,6 +45,26 @@ The archives for Rise of the Dragon contain files with these extensions:
 .SDS
 .SNG - Song files?
 .TTM - Action script files.
+```
+
+Amiga version:
+```
+.ADL
+.ADS
+.AMG
+.BMP
+.CRS
+.FNT
+.GDS
+.INS - Instrument (IFF 8SVX audio).
+.PAL
+.REQ
+.RST
+.SCR
+.SDS
+.SNG
+.TTM
+
 ```
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
