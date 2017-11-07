@@ -72,7 +72,7 @@ Mac version:
 .ADH
 .ADL
 .ADS
-.BMP
+.BMP - Foreground sprite (BIN|VGA).
 .FNT
 .GDS
 .PAL
