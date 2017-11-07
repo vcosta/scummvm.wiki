@@ -69,8 +69,20 @@ Amiga version:
 
 Mac version:
 ```
+.ADH
+.ADL
+.ADS
+.BMP
+.FNT
+.GDS
+.PAL
+.REQ
+.RST
 .SCR - Background screen (BIN|VGA).
-.SX - Sound (snd?).
+.SDS
+.SX - Sound (System 7 snd?).
+.TTM
+.VIN
 ```
 MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. Also see:
 http://systemsoundext.sourceforge.net/
