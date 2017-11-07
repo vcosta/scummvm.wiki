@@ -93,7 +93,7 @@ I have had less luck with the Amiga images. I hoped it was using the IFF-ILBM im
 ```
 All the .BMP and .SCR images are in BIN|VGA format. The BIN|VGA chunks are LZW compressed. We have a decoder.
 
-The sound may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
+The sounds may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
 * http://systemsoundext.sourceforge.net/
 * https://github.com/Aleph-One-Marathon/alephone/blob/master/Source_Files/Sound/SoundFile.cpp
 
