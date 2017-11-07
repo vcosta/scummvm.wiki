@@ -59,13 +59,13 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .CRS - Cursor?
 .FNT
 .GDS
-.INS - Instrument (IFF-8SVX).
+.INS - INStrument (IFF-8SVX).
 .PAL
 .REQ
 .RST
 .SCR
 .SDS
-.SNG - Music (IFF-SMUS).
+.SNG - SoNG (IFF-SMUS).
 .TTM
 ```
 .INS sound samples are in [IFF-8SVX](http://wiki.amigaos.net/wiki/8SVX_IFF_8-Bit_Sampled_Voice) format. These can be played with libavcodec i.e. `ffplay`. The files still have this comment: "Created Or Edited With Synthia Professional.". Synthia is a music composer suite, which comes with the SMUS Player software, that reads [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format music. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), another Dynamix game also based on the DGDS, also has music in this format. [UADE](http://zakalwe.fi/uade/) can play IFF-SMUS music.
