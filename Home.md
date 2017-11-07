@@ -3,7 +3,10 @@ Games which used DGDS include: Quarky & Quaysoo's Turbo Science, Heart of China,
 
 The database format seems to have been used in several Dynamix games, in several versions, from the early titles to the later titles. So some parts of the file formats are also common with much later games like the RPG game: [Betrayal at Krondor](http://xbak.sourceforge.net/).
 
-I am mainly interested in "Rise of the Dragon" and "Heart of China". Rise of the Dragon (PC version) contains these files:
+I am mainly interested in "Rise of the Dragon" and "Heart of China".
+
+# Rise of the Dragon (PC version)
+contains these files:
 ```
  102094 DRAGON.EXE
   21152 INSTALL.COM
@@ -47,7 +50,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .TTM - Action script files.
 ```
 
-Amiga version:
+# Rise of the Dragon (Amiga version)
 ```
 .ADL
 .ADS
@@ -67,7 +70,7 @@ Amiga version:
 ```
 .INS sound samples are in [IFF-8SVX](http://wiki.amigaos.net/wiki/8SVX_IFF_8-Bit_Sampled_Voice) format. These can be played with libavcodec i.e. `ffplay`. The files still have this comment: "Created Or Edited With Synthia Professional.". Synthia is a music composer suite, which comes with the SMUS Player software, that reads [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format music. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), another Dynamix game also based on the DGDS, also has music in this format. [UADE](http://zakalwe.fi/uade/) can play IFF-SMUS music.
 
-Mac version:
+# Rise of the Dragon (Mac version)
 ```
 .ADH
 .ADL
@@ -84,7 +87,9 @@ Mac version:
 .TTM
 .VIN
 ```
-MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. Also see:
+All the .BMP and .SCR pictures are uncompressed in the BIN/VGA format.
+
+The sound may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. Also see:
 http://systemsoundext.sourceforge.net/
 
 The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
