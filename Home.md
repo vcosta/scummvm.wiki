@@ -80,6 +80,8 @@ Perhaps they are Lempel-Ziv encoded? The numbers in the string look like a date:
 Quoting [this page](http://unusedino.de/ec64/technical/formats/lha.html):
 > The letters typically used in the compression string come from a combination of the creators initials of the LZ algorithm, Lempel/Ziv, and  the  author of the LHA program, Haruyasu Yoshizaki.
 
+Perhaps `NS` is the name of one of the programmers: Nels Bruckner.
+
 ### Rise of the Dragon (Mac version)
 ```
 .ADH
