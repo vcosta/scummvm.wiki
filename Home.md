@@ -31,7 +31,7 @@ The game data is stored in the VOLUME.* files with some game text strings being 
 
 VOLUME.VGA contains an index of the files stored in the VOLUME.00* archives. Files inside the archives can be either uncompressed, RLE compressed, or LZW compressed. If you place a file inside the game root dir, it will be loaded before the files in the archives.
 
-The files contain a named header (like, "SCR") followed by a colon (':') and then 4 bytes for the file size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
+The files often contain named chunk headers (like, "SCR") followed by a colon (':') and then 4 bytes for the chunk size, with the highest bit on the file size value enabled when the chunk contains more chunks inside it.
 
 The archives for Rise of the Dragon (PC) contain files with these extensions:
 
