@@ -102,6 +102,7 @@ All the .BMP and .SCR images are in BIN|VGA format. The BIN|VGA chunks are LZW c
 The sounds may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
 * http://systemsoundext.sourceforge.net/
 * https://github.com/Aleph-One-Marathon/alephone/blob/master/Source_Files/Sound/SoundFile.cpp
+* http://svn.code.sf.net/p/openquicktime/code/trunk/audioplugins/simple/
 
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
