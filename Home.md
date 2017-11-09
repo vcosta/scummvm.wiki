@@ -100,10 +100,7 @@ Perhaps `NS` is the name of one of the programmers: [Nels Bruckner](http://www.m
 ```
 All the .BMP and .SCR images are in BIN|VGA format. The BIN|VGA chunks are LZW compressed. We have a decoder.
 
-The sounds may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
-* https://github.com/scummvm/scummvm/blob/master/audio/decoders/mac_snd.h
-
-Or maybe not. The game comes with three files: `macsnd.drv`, `midi.rll`, and `Sound.p`.
+The game comes with three files: `macsnd.drv`, `midi.rll`, and `Sound.p`.
 `Sound.p` seems to have unsigned 8-bit PCM sound samples for the instruments. While `macsnd.drv` looks like this:
 > $ od -N64 -c macsnd.drv.rsrc 
 0000000  \0 005 026  \a  \0 002  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0
