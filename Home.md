@@ -103,6 +103,15 @@ All the .BMP and .SCR images are in BIN|VGA format. The BIN|VGA chunks are LZW c
 The sounds may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/SoundApp/formats.html#system7) format. See:
 * https://github.com/scummvm/scummvm/blob/master/audio/decoders/mac_snd.h
 
+Or maybe not. The game comes with three files: `macsnd.drv`, `midi.rll`, and `Sound.p`.
+`Sound.p` seems to have unsigned 8-bit PCM sound samples. The macsnd.drv looks like this:
+> $ od -N64 -c macsnd.drv.rsrc 
+0000000  \0 005 026  \a  \0 002  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0
+0000020  \0  \0  \0  \0  \0  \0  \0  \0  \0 002  \0  \0  \0  \t  \0  \0
+0000040  \0   2  \0  \0  \0      \0  \0  \0 002  \0  \0  \0   R  \0  \0
+0000060   _ 272   C   O   D   E   S   C   I   V 001  \0  \0  \0  \0  \0
+0000100
+
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
 * https://github.com/alexbevi/scummvm/tree/dgds
