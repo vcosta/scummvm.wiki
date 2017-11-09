@@ -104,13 +104,15 @@ The sounds may be in MacOS [snd](http://www-cs-students.stanford.edu/~franke/Sou
 * https://github.com/scummvm/scummvm/blob/master/audio/decoders/mac_snd.h
 
 Or maybe not. The game comes with three files: `macsnd.drv`, `midi.rll`, and `Sound.p`.
-`Sound.p` seems to have unsigned 8-bit PCM sound samples. The macsnd.drv looks like this:
+`Sound.p` seems to have unsigned 8-bit PCM sound samples for the instruments. While `macsnd.drv` looks like this:
 > $ od -N64 -c macsnd.drv.rsrc 
 0000000  \0 005 026  \a  \0 002  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0
 0000020  \0  \0  \0  \0  \0  \0  \0  \0  \0 002  \0  \0  \0  \t  \0  \0
 0000040  \0   2  \0  \0  \0      \0  \0  \0 002  \0  \0  \0   R  \0  \0
 0000060   _ 272   C   O   D   E   S   C   I   V 001  \0  \0  \0  \0  \0
 0000100
+
+Note the `CODESCIV` text. Maybe it uses the same sound driver as an SCI game.
 
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
