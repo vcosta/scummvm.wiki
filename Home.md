@@ -59,7 +59,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .CRS - cursors?
 .FNT
 .GDS
-.INS - instruments (IFF-8SVX).
+.INS - instruments (AIFF).
 .PAL
 .REQ
 .RST
