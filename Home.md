@@ -94,7 +94,7 @@ Perhaps `NS` is the name of one of the programmers: [Nels Bruckner](http://www.m
 .RST
 .SCR - background screens (BIN|VGA).
 .SDS
-.SX - sounds (System 7 snd?).
+.SX - sounds (Sierra SCI .SND?).
 .TTM
 .VIN
 ```
