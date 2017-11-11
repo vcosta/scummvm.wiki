@@ -36,18 +36,18 @@ The files often contain named chunk headers (like, "SCR") followed by a colon ('
 The archives for Rise of the Dragon (PC) contain files with these extensions:
 
 ```
-.ADS
+.ADS - invokes .TTM.
 .BMP - bitmaps.
 .FNT - EGA fonts.
-.GDS
-.OVL
+.GDS - game code?
+.OVL - drivers (video|sound).
 .PAL - VGA palettes.
-.REQ
+.REQ 
 .RST
 .SCR - background screens.
-.SDS - dialogues text.
+.SDS - game code? w/ dialogues text. invokes .ADS.
 .SNG - songs (Sierra SCI SND format).
-.TTM - action scripts.
+.TTM - cinematic scripts.
 ```
 
 ### Rise of the Dragon (Amiga version)
