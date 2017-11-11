@@ -79,7 +79,7 @@ Perhaps they are Lempel-Ziv encoded? The numbers in the string look like a date:
 Quoting [this page](http://unusedino.de/ec64/technical/formats/lha.html):
 > The letters typically used in the compression string come from a combination of the creators initials of the LZ algorithm, Lempel/Ziv, and  the  author of the LHA program, Haruyasu Yoshizaki.
 
-Perhaps `NS` is the name of one of the programmers: [Nels Bruckner](http://www.mobygames.com/developer/sheet/view/developerId,416/). Still, the levels of compression involved, given we know the size of the raw images, suggests a RLE compression algorithm of some kind.
+Perhaps `NS` is the name of one of the programmers: [Nels Bruckner](http://www.mobygames.com/developer/sheet/view/developerId,416/). Still, the levels of compression involved, given we know the size of the raw images, suggests a RLE compression of some kind.
 
 ### Rise of the Dragon (Mac version)
 ```
