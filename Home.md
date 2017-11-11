@@ -45,7 +45,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .REQ 
 .RST
 .SCR - background screens.
-.SDS - game code? w/ dialogues text. invokes .ADS.
+.SDS - game database? w/ dialogues text & item descriptions. invokes .ADS.
 .SNG - songs (Sierra SCI SND format).
 .TTM - cinematic scripts.
 ```
