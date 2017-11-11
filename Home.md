@@ -109,7 +109,7 @@ The game comes with three files: `macsnd.drv`, `midi.rll`, and `Sound.p`.
 0000060   _ 272   C   O   D   E   S   C   I   V 001  \0  \0  \0  \0  \0
 0000100
 
-Note the `CODESCIV` text. This suggests a Sierra SCI game sound driver.
+Note the `CODESCIV` text. This suggests a Sierra SCI game sound driver like in the PC port.
 
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
