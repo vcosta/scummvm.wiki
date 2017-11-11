@@ -68,8 +68,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .SNG - songs (IFF-SMUS).
 .TTM
 ```
-.INS sound samples are in [AIFF](http://paulbourke.net/dataformats/audio/) format. These can be played with libavcodec i.e. `ffplay`. The files still have this comment: "Created Or Edited With Synthia Professional.". Synthia is a music composer suite, which comes with the SMUS Player software, that reads [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format music. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), another Dynamix game also based on the DGDS, also has music in this format. [UADE](http://zakalwe.fi/uade/) can play IFF-SMUS music. See:
-* https://github.com/scummvm/scummvm/blob/master/audio/decoders/iff_sound.h
+.INS sound samples are in [AIFF](http://paulbourke.net/dataformats/audio/) format. These can be played with libavcodec i.e. `ffplay`. The files still have this comment: "Created Or Edited With Synthia Professional.". Synthia is a music composer suite, which comes with the SMUS Player software, that reads [IFF-SMUS](http://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score) format music. [ExoticA](https://www.exotica.org.uk/wiki/Sonix_Music_Driver) claims that Stellar 7 (Amiga), another Dynamix game also based on the DGDS, also has music in this format. [UADE](http://zakalwe.fi/uade/) can play IFF-SMUS music.
 
 I have had less luck with the Amiga images. I hoped it was using the IFF-ILBM image format. But it seems likely that the image data is compressed. The data chunks have this string inside:
 > LZNS05031990
