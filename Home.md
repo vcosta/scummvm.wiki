@@ -112,7 +112,7 @@ Note the `CODESCIV` text. This suggests a Sierra SCI game sound driver, like in 
 
 ### Links to previous DGDS engine attempts
 * https://github.com/bluegr/scummvm-dgds
-* https://github.com/alexbevi/scummvm/tree/dgds
+* https://github.com/alexbevi/scummvm/tree/dgds/engines/dgds
 
 ### Links to DGDS resources
 * http://www.shikadi.net/moddingwiki/RES_Format_(Stellar_7)
