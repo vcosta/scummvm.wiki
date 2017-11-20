@@ -36,6 +36,8 @@ The files often contain named chunk headers (like, "SCR") followed by a colon ('
 The archives for Rise of the Dragon (PC) contain files with these extensions:
 
 ```
+.ADH
+.ADL
 .ADS - invokes .TTM.
 .BMP - bitmaps.
 .FNT - EGA fonts.
