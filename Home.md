@@ -40,7 +40,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .BMP - bitmaps.
 .FNT - EGA fonts.
 .GDS - game code?
-.OVL - drivers (video|sound). patch files (001,003,101) (instruments).
+.OVL - drivers (video|sound). sound patch files (001,003,101) (instruments).
 .PAL - VGA palettes.
 .REQ 
 .RST
