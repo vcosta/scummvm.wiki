@@ -51,7 +51,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 .SNG - songs (Sierra SCI 1.2 .SND format).
 .TTM - cinematic scripts.
 ```
- .SCR image files contain 320x200 8-bit screens, while .BMP image files contain a linear array of variable sized bitmaps. The .BMP and .SCR image files can have BIN:|VGA: chunks where each chunk has 4-bits for a full 8-bit VGA image. The BIN: low 4-bit chunk is used for EGA displays, with the VGA: chunk's high 4-bits add to that, to provide 8-bits for VGA displays. Instead of both these BIN:|VGA: chunks, the image files can have a single VQT: chunk which contains a compressed image (uses block compression with vector quantization?).
+ .SCR image files contain 320x200 8-bit screens, while .BMP image files contain a linear array of variable sized bitmaps. The .BMP and .SCR image files can have BIN:|VGA: chunks where each chunk has 4-bits for a full 8-bit VGA image. The BIN: low 4-bit chunk is used for EGA displays, with the VGA: chunk's high 4-bits add to that, to provide 8-bits for VGA displays. Instead of both these BIN:|VGA: chunks, the image files can have a single VQT: chunk which contains a compressed image (uses block compression with [vector quantization?](http://www.data-compression.com/vq.html)).
 
 ### Rise of the Dragon (Amiga version)
 ```
