@@ -121,6 +121,7 @@ Note the `CODESCIV` text. This suggests a Sierra SCI game sound driver, similar 
 * http://www.shikadi.net/moddingwiki/RES_Format_(Stellar_7)
 * http://www.shikadi.net/moddingwiki/TIM_Resource_Format
 * http://wiki.osdev.org/VGA_Hardware
+* https://pastebin.com/raw/8x1wrKb4
 
 ### Curiosities
 * https://everything2.com/node/1700631
