@@ -1,5 +1,5 @@
 This fork was done as a sandbox to experiment with a DGDS (Dynamix) SCUMMVM engine.
-Games which used DGDS include: Quarky & Quaysoo's Turbo Science, Heart of China, The Adventures of Willy Beamish, Rise of the Dragon, Space Quest V: The Next Mutation Demo.
+Games which used DGDS include: Quarky & Quaysoo's Turbo Science, Heart of China, The Adventures of Willy Beamish, Rise of the Dragon, Space Quest V: The Next Mutation Demo. Johnny Castaway screensaver.
 
 The database format seems to have been used in several Dynamix games, in several versions, from the early titles to the later titles. This means that parts of the file formats are also common with much later games like the RPG game: [Betrayal at Krondor](http://xbak.sourceforge.net/).
 
