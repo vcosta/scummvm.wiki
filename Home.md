@@ -76,7 +76,7 @@ The archives for Rise of the Dragon (PC) contain files with these extensions:
 I have had less luck with the Amiga images. I hoped it was using the IFF-ILBM image format. But it seems likely that the image data is compressed. The data chunks have this string inside:
 > LZNS05031990
 
-Perhaps they are Lempel-Ziv encoded? The numbers in the string look like a date: 05-01-1990.
+Perhaps they are Lempel-Ziv encoded? The numbers in the string look like a date: 05-03-1990.
 
 Quoting [this page](http://unusedino.de/ec64/technical/formats/lha.html):
 > The letters typically used in the compression string come from a combination of the creators initials of the LZ algorithm, Lempel/Ziv, and  the  author of the LHA program, Haruyasu Yoshizaki.
